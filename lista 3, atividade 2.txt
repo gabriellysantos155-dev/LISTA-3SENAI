@@ -1,0 +1,8 @@
+function lucro(quantidade) {
+let precoCompra = 25;
+let precoVenda = 40;
+let lucroUnidade =precoVenda - precoCompra;
+let lucroTotal = lucroUnidade * quantidade;
+return "R$ " + lucroTotal;
+}
+console.log(lucro(10));

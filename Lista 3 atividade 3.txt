@@ -1,0 +1,9 @@
+function desconto(preco) {
+  let valorDesconto = preco * 0.10;
+  let precoFinal = preco - valorDesconto;
+
+  return "Desconto: R$ " + valorDesconto +
+         " | Preço final: R$ " + precoFinal;
+}
+
+console.log(desconto(200));

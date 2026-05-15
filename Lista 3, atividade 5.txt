@@ -1,0 +1,7 @@
+function comissao(vendas) {
+  let valorComissao = vendas * 0.05;
+
+  return "Comissão: R$ " + valorComissao;
+}
+
+console.log(comissao(5000));

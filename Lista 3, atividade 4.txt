@@ -1,0 +1,12 @@
+function jurosSimples(meses) {
+  let capital = 1000;
+  let taxa = 0.05;
+
+  let juros = capital * taxa * meses;
+  let total = capital + juros;
+
+  return "Juros: R$ " + juros +
+         " | Total: R$ " + total;
+}
+
+console.log(jurosSimples(6));

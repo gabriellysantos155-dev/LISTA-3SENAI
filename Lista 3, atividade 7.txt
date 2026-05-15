@@ -1,0 +1,8 @@
+function estoque(vendidos) {
+  let estoqueInicial = 120;
+  let restante = estoqueInicial - vendidos;
+
+  return "Estoque restante: " + restante;
+}
+
+console.log(estoque(30));

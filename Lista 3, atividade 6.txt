@@ -1,0 +1,9 @@
+function mediaVendas(v1, v2, v3, v4, v5, v6, v7) {
+  let total = v1 + v2 + v3 + v4 + v5 + v6 + v7;
+  let media = total / 7;
+
+  return "Total: R$ " + total +
+         " | Média: R$ " + media;
+}
+
+console.log(mediaVendas(100, 200, 150, 300, 250, 400, 500));

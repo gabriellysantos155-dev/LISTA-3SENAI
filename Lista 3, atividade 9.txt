@@ -1,0 +1,8 @@
+function parcelas(valorCompra) {
+  let numeroParcelas = 5;
+  let valorParcela = valorCompra / numeroParcelas;
+
+  return "Parcelas: R$ " + valorParcela;
+}
+
+console.log(parcelas(1000));

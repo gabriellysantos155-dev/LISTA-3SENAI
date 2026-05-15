@@ -1,0 +1,9 @@
+function aumento(preco) {
+  let valorAumento = preco * 0.15;
+  let novoPreco = preco + valorAumento;
+
+  return "Aumento: R$ " + valorAumento +
+         " | Novo preço: R$ " + novoPreco;
+}
+
+console.log(aumento(100));

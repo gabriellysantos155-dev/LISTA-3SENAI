@@ -1,0 +1,9 @@
+function jurosCompostos(valorInicial, meses) {
+  let taxa = 0.02;
+
+  let valorFinal = valorInicial * (1 + taxa) ** meses;
+
+  return "Valor final: R$ " + valorFinal;
+}
+
+console.log(jurosCompostos(1000, 12));
